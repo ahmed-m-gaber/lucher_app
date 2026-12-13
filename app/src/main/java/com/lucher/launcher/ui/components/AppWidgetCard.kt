@@ -58,6 +58,9 @@ import com.lucher.launcher.ui.theme.LucherColors
 import com.lucher.launcher.widget.AppWidgetController
 import kotlin.math.abs
 import kotlin.math.roundToInt
+import android.graphics.Outline
+import android.view.View
+import android.view.ViewOutlineProvider
 
 private class HostViewHolder {
     var view: AppWidgetHostView? = null
@@ -132,6 +135,25 @@ private class WidgetTouchWrapper(context: Context) : FrameLayout(context) {
         removeCallbacks(longPressRunnable)
         super.onDetachedFromWindow()
     }
+
+    var cornerRadiusPx: Float = 0f
+    set(value) {
+        field = value
+        clipToOutline = value > 0f
+        invalidateOutline()
+    }
+
+init {
+    outlineProvider = object : ViewOutlineProvider() {
+        override fun getOutline(view: View, outline: Outline) {
+            if (cornerRadiusPx > 0f) {
+                outline.setRoundRect(0, 0, view.width, view.height, cornerRadiusPx)
+            } else {
+                outline.setRect(0, 0, view.width, view.height)
+            }
+        }
+    }
+}
 }
 
 @Composable
@@ -270,13 +292,13 @@ fun FreeformAppWidgetCard(
             Box(
                 modifier = Modifier
                     .fillMaxSize()
-                    .clip(RoundedCornerShape(16.dp))
+                    .clip(RoundedCornerShape(12.dp))
                     .then(
                         if (isEditing) {
                             Modifier.border(
                                 width = 1.5.dp,
                                 color = LucherColors.TextPrimary.copy(alpha = 0.85f),
-                                shape = RoundedCornerShape(16.dp)
+                                shape = RoundedCornerShape(12.dp)
                             )
                         } else {
                             Modifier
@@ -304,44 +326,48 @@ fun FreeformAppWidgetCard(
                         )
                     }
                 } else {
-                    AndroidView(
-                        modifier = Modifier.fillMaxSize(),
-                        factory = { ctx ->
-                            val wrapper = WidgetTouchWrapper(ctx).apply {
-                                isEditMode = isEditing
-                                onLongPressDetected = { currentOnEnterEdit() }
-                            }
-                            val hostView = widgetController.createHostView(
-                                context = ctx,
-                                appWidgetId = config.appWidgetId,
-                                info = providerInfo
-                            )
-                            if (hostView != null) {
-                                holder.view = hostView
-                                wrapper.addView(
-                                    hostView,
-                                    FrameLayout.LayoutParams(
-                                        ViewGroup.LayoutParams.MATCH_PARENT,
-                                        ViewGroup.LayoutParams.MATCH_PARENT
-                                    )
-                                )
-                            }
-                            wrapper
-                        },
-                        update = { wrapper ->
-                            wrapper.isEditMode = isEditing
-                            wrapper.onLongPressDetected = { currentOnEnterEdit() }
-                            val child = wrapper.getChildAt(0)
-                            if (child is AppWidgetHostView) {
-                                holder.view = child
-                                updateWidgetHostViewSize(
-                                    child,
-                                    draftW.roundToInt(),
-                                    draftH.roundToInt()
-                                )
-                            }
-                        }
-                    )
+                    val cornerRadiusPx = with(density) { 20.dp.toPx() }
+
+AndroidView(
+    modifier = Modifier.fillMaxSize(),
+    factory = { ctx ->
+        val wrapper = WidgetTouchWrapper(ctx).apply {
+            isEditMode = isEditing
+            onLongPressDetected = { currentOnEnterEdit() }
+        }
+        val hostView = widgetController.createHostView(
+            context = ctx,
+            appWidgetId = config.appWidgetId,
+            info = providerInfo
+        )
+        if (hostView != null) {
+            holder.view = hostView
+            applyRoundedOutlineToWidget(hostView, cornerRadiusPx)
+            wrapper.addView(
+                hostView,
+                FrameLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.MATCH_PARENT
+                )
+            )
+        }
+        wrapper
+    },
+    update = { wrapper ->
+        wrapper.isEditMode = isEditing
+        wrapper.onLongPressDetected = { currentOnEnterEdit() }
+        val child = wrapper.getChildAt(0)
+        if (child is AppWidgetHostView) {
+            holder.view = child
+            updateWidgetHostViewSize(
+                child,
+                draftW.roundToInt(),
+                draftH.roundToInt()
+            )
+            applyRoundedOutlineToWidget(child, cornerRadiusPx)
+        }
+    }
+)
                 }
 
                 // In Edit Mode, capture body drags smoothly on top of the AndroidView.
@@ -704,5 +730,24 @@ private fun updateWidgetHostViewSize(
             )
         }
     } catch (_: Exception) {
+    }
+}
+private fun applyRoundedOutlineToWidget(view: android.view.View, radiusPx: Float) {
+    view.outlineProvider = object : android.view.ViewOutlineProvider() {
+        override fun getOutline(target: android.view.View, outline: android.graphics.Outline) {
+            if (radiusPx > 0f && target.width > 0 && target.height > 0) {
+                outline.setRoundRect(0, 0, target.width, target.height, radiusPx)
+            } else {
+                outline.setRect(0, 0, target.width, target.height)
+            }
+        }
+    }
+    view.clipToOutline = radiusPx > 0f
+    view.invalidateOutline()
+
+    if (view is ViewGroup) {
+        for (i in 0 until view.childCount) {
+            applyRoundedOutlineToWidget(view.getChildAt(i), radiusPx)
+        }
     }
 }
