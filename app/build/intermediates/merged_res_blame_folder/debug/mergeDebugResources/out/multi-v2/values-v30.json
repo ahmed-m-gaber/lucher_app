@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.lucher.launcher.app-mergeDebugResources-44:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/home/catman/.gradle/caches/9.5.0/transforms/59fe7120cce00495a9ac46e95cdfd458/transformed/material3/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

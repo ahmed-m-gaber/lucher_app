@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.3.1" type="partial_results">
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.intent.action.DELETE (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/lucher/launcher/data/repository/InstalledAppsRepository.kt"
+                            line="150"
+                            column="22"
+                            startOffset="5556"
+                            endLine="150"
+                            endColumn="50"
+                            endOffset="5584"/>
+                    </map>
+                    <map id="android.settings.APPLICATION_DETAILS_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/lucher/launcher/data/repository/InstalledAppsRepository.kt"
+                            line="139"
+                            column="22"
+                            startOffset="5199"
+                            endLine="139"
+                            endColumn="74"
+                            endOffset="5251"/>
+                    </map>
+                    <map id="android.settings.HOME_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/lucher/launcher/MainActivity.kt"
+                            line="291"
+                            column="27"
+                            startOffset="10591"
+                            endLine="291"
+                            endColumn="64"
+                            endOffset="10628"/>
+                    </map>
+                    <map id="android.settings.SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/lucher/launcher/MainActivity.kt"
+                            line="294"
+                            column="31"
+                            startOffset="10711"
+                            endLine="294"
+                            endColumn="63"
+                            endOffset="10743"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.lucher.launcher.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="mipmap[ic_launcher(U)],string[app_name(U)],style[Theme_LucherLauncher(U)];;;;"/>
+    </map>
+
+</incidents>

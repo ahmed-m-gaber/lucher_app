@@ -1,0 +1,190 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.lucher.launcher"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="29"
+8-->INJECTED
+9        android:targetSdkVersion="35" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+11-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:5:5-7:53
+11-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:6:9-61
+12    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+12-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:8:5-10:47
+12-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:9:9-62
+13    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+13-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:11:5-72
+13-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:11:22-69
+14    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+14-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:12:5-82
+14-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:12:22-79
+15
+16    <permission
+16-->[androidx.core:core:1.16.0] /home/catman/.gradle/caches/9.5.0/transforms/622e745a921b35299467fe5490d497f7/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+17        android:name="com.lucher.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.16.0] /home/catman/.gradle/caches/9.5.0/transforms/622e745a921b35299467fe5490d497f7/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.16.0] /home/catman/.gradle/caches/9.5.0/transforms/622e745a921b35299467fe5490d497f7/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.lucher.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.16.0] /home/catman/.gradle/caches/9.5.0/transforms/622e745a921b35299467fe5490d497f7/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.16.0] /home/catman/.gradle/caches/9.5.0/transforms/622e745a921b35299467fe5490d497f7/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:14:5-41:19
+23        android:name="com.lucher.launcher.LucherApplication"
+23-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:15:9-42
+24        android:allowBackup="true"
+24-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:16:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.16.0] /home/catman/.gradle/caches/9.5.0/transforms/622e745a921b35299467fe5490d497f7/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+27-->INJECTED
+28        android:icon="@mipmap/ic_launcher"
+28-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:17:9-43
+29        android:label="@string/app_name"
+29-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:18:9-41
+30        android:roundIcon="@mipmap/ic_launcher"
+30-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:19:9-48
+31        android:supportsRtl="true"
+31-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:20:9-35
+32        android:theme="@style/Theme.LucherLauncher" >
+32-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:21:9-52
+33        <activity
+33-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:23:9-39:20
+34            android:name="com.lucher.launcher.MainActivity"
+34-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:24:13-41
+35            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+35-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:25:13-98
+36            android:excludeFromRecents="true"
+36-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:26:13-46
+37            android:exported="true"
+37-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:27:13-36
+38            android:launchMode="singleTask"
+38-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:28:13-44
+39            android:stateNotNeeded="true"
+39-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:29:13-42
+40            android:taskAffinity=""
+40-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:30:13-36
+41            android:windowSoftInputMode="adjustResize|stateAlwaysHidden" >
+41-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:31:13-73
+42            <intent-filter>
+42-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:32:13-38:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:33:17-69
+43-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:33:25-66
+44
+45                <category android:name="android.intent.category.HOME" />
+45-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:35:17-73
+45-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:35:27-70
+46                <category android:name="android.intent.category.DEFAULT" />
+46-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:36:17-76
+46-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:36:27-73
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:37:17-77
+47-->/home/catman/Projects/lucher_app/app/src/main/AndroidManifest.xml:37:27-74
+48            </intent-filter>
+49        </activity>
+50        <activity
+50-->[androidx.compose.ui:ui-tooling-android:1.10.0] /home/catman/.gradle/caches/9.5.0/transforms/63bfec19eb537221ff65050b6d77418a/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+51            android:name="androidx.compose.ui.tooling.PreviewActivity"
+51-->[androidx.compose.ui:ui-tooling-android:1.10.0] /home/catman/.gradle/caches/9.5.0/transforms/63bfec19eb537221ff65050b6d77418a/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+52            android:exported="true" />
+52-->[androidx.compose.ui:ui-tooling-android:1.10.0] /home/catman/.gradle/caches/9.5.0/transforms/63bfec19eb537221ff65050b6d77418a/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+53
+54        <provider
+54-->[androidx.emoji2:emoji2:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/69d4f94d6abb7dc0b5ad82c84a289f70/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+55            android:name="androidx.startup.InitializationProvider"
+55-->[androidx.emoji2:emoji2:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/69d4f94d6abb7dc0b5ad82c84a289f70/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+56            android:authorities="com.lucher.launcher.androidx-startup"
+56-->[androidx.emoji2:emoji2:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/69d4f94d6abb7dc0b5ad82c84a289f70/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+57            android:exported="false" >
+57-->[androidx.emoji2:emoji2:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/69d4f94d6abb7dc0b5ad82c84a289f70/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+58            <meta-data
+58-->[androidx.emoji2:emoji2:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/69d4f94d6abb7dc0b5ad82c84a289f70/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+59                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+59-->[androidx.emoji2:emoji2:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/69d4f94d6abb7dc0b5ad82c84a289f70/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+60                android:value="androidx.startup" />
+60-->[androidx.emoji2:emoji2:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/69d4f94d6abb7dc0b5ad82c84a289f70/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+61            <meta-data
+61-->[androidx.lifecycle:lifecycle-process:2.9.4] /home/catman/.gradle/caches/9.5.0/transforms/b7567317f26fe5bc1b953389893b00d6/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+62-->[androidx.lifecycle:lifecycle-process:2.9.4] /home/catman/.gradle/caches/9.5.0/transforms/b7567317f26fe5bc1b953389893b00d6/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:30:17-78
+63                android:value="androidx.startup" />
+63-->[androidx.lifecycle:lifecycle-process:2.9.4] /home/catman/.gradle/caches/9.5.0/transforms/b7567317f26fe5bc1b953389893b00d6/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:31:17-49
+64            <meta-data
+64-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+65-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+66                android:value="androidx.startup" />
+66-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+67        </provider>
+68
+69        <uses-library
+69-->[androidx.window:window:1.5.0] /home/catman/.gradle/caches/9.5.0/transforms/332011de730dbaa3404d7a50c7f3ef08/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+70            android:name="androidx.window.extensions"
+70-->[androidx.window:window:1.5.0] /home/catman/.gradle/caches/9.5.0/transforms/332011de730dbaa3404d7a50c7f3ef08/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+71            android:required="false" />
+71-->[androidx.window:window:1.5.0] /home/catman/.gradle/caches/9.5.0/transforms/332011de730dbaa3404d7a50c7f3ef08/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+72        <uses-library
+72-->[androidx.window:window:1.5.0] /home/catman/.gradle/caches/9.5.0/transforms/332011de730dbaa3404d7a50c7f3ef08/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+73            android:name="androidx.window.sidecar"
+73-->[androidx.window:window:1.5.0] /home/catman/.gradle/caches/9.5.0/transforms/332011de730dbaa3404d7a50c7f3ef08/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+74            android:required="false" />
+74-->[androidx.window:window:1.5.0] /home/catman/.gradle/caches/9.5.0/transforms/332011de730dbaa3404d7a50c7f3ef08/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+75
+76        <service
+76-->[androidx.room:room-runtime-android:2.8.5] /home/catman/.gradle/caches/9.5.0/transforms/bdafd39cae50205f3c788dca2dd5a9f7/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+77            android:name="androidx.room.MultiInstanceInvalidationService"
+77-->[androidx.room:room-runtime-android:2.8.5] /home/catman/.gradle/caches/9.5.0/transforms/bdafd39cae50205f3c788dca2dd5a9f7/transformed/room-runtime/AndroidManifest.xml:25:13-74
+78            android:directBootAware="true"
+78-->[androidx.room:room-runtime-android:2.8.5] /home/catman/.gradle/caches/9.5.0/transforms/bdafd39cae50205f3c788dca2dd5a9f7/transformed/room-runtime/AndroidManifest.xml:26:13-43
+79            android:exported="false" />
+79-->[androidx.room:room-runtime-android:2.8.5] /home/catman/.gradle/caches/9.5.0/transforms/bdafd39cae50205f3c788dca2dd5a9f7/transformed/room-runtime/AndroidManifest.xml:27:13-37
+80
+81        <receiver
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+82            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+83            android:directBootAware="false"
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+84            android:enabled="true"
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+85            android:exported="true"
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+86            android:permission="android.permission.DUMP" >
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+88                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+89            </intent-filter>
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+91                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+94                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+97                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/catman/.gradle/caches/9.5.0/transforms/cb3e78936416b344a7d21d0e0fa8be2d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+98            </intent-filter>
+99        </receiver>
+100    </application>
+101
+102</manifest>

@@ -1,0 +1,4 @@
+com.lucher.launcher
+mipmap ic_launcher
+string app_name
+style Theme_LucherLauncher

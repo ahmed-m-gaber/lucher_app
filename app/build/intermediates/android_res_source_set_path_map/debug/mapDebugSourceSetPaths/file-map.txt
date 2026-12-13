@@ -1,0 +1,8 @@
+com.lucher.launcher.app-pngs-0 /home/catman/Projects/lucher_app/app/build/generated/res/pngs/debug
+com.lucher.launcher.app-updated_navigation_xml-1 /home/catman/Projects/lucher_app/app/build/generated/updated_navigation_xml/debug
+com.lucher.launcher.app-packageDebugResources-2 /home/catman/Projects/lucher_app/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.lucher.launcher.app-packageDebugResources-3 /home/catman/Projects/lucher_app/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.lucher.launcher.app-debug-4 /home/catman/Projects/lucher_app/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.lucher.launcher.app-debug-5 /home/catman/Projects/lucher_app/app/src/debug/res
+com.lucher.launcher.app-main-6 /home/catman/Projects/lucher_app/app/src/main/res
+gradleHome-0 /home/catman/.gradle
